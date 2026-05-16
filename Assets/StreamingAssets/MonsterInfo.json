@@ -1,0 +1,16 @@
+[
+{"id":1,"res":"Monster/Z1","animator":"Animator/Monster/Aggresive","atk":4,"moveSpeed":4,"roundSpeed":100,"hp":100,"atkOffst":1.1,"money":50},
+{"id":2,"res":"Monster/Z1","animator":"Animator/Monster/Broken","atk":4,"moveSpeed":3.5,"roundSpeed":100,"hp":100,"atkOffst":1.1,"money":50},
+{"id":3,"res":"Monster/Z1","animator":"Animator/Monster/Calm","atk":4,"moveSpeed":3,"roundSpeed":100,"hp":100,"atkOffst":1.1,"money":50},
+{"id":4,"res":"Monster/Z2","animator":"Animator/Monster/Aggresive","atk":5,"moveSpeed":4,"roundSpeed":100,"hp":100,"atkOffst":1,"money":60},
+{"id":5,"res":"Monster/Z2","animator":"Animator/Monster/Broken","atk":5,"moveSpeed":3.5,"roundSpeed":100,"hp":100,"atkOffst":1,"money":60},
+{"id":6,"res":"Monster/Z2","animator":"Animator/Monster/Calm","atk":5,"moveSpeed":3,"roundSpeed":100,"hp":100,"atkOffst":1,"money":60},
+{"id":7,"res":"Monster/Z3","animator":"Animator/Monster/Aggresive","atk":6,"moveSpeed":4,"roundSpeed":100,"hp":110,"atkOffst":0.9,"money":70},
+{"id":8,"res":"Monster/Z3","animator":"Animator/Monster/Broken","atk":6,"moveSpeed":3.7,"roundSpeed":100,"hp":110,"atkOffst":0.9,"money":70},
+{"id":9,"res":"Monster/Z3","animator":"Animator/Monster/Calm","atk":6,"moveSpeed":3.2,"roundSpeed":100,"hp":110,"atkOffst":0.9,"money":70},
+{"id":10,"res":"Monster/Z4","animator":"Animator/Monster/Aggresive","atk":7,"moveSpeed":4,"roundSpeed":100,"hp":120,"atkOffst":0.8,"money":80},
+{"id":11,"res":"Monster/Z4","animator":"Animator/Monster/Broken","atk":7,"moveSpeed":3.7,"roundSpeed":100,"hp":120,"atkOffst":0.8,"money":80},
+{"id":12,"res":"Monster/Z4","animator":"Animator/Monster/Calm","atk":7,"moveSpeed":3.2,"roundSpeed":100,"hp":120,"atkOffst":0.8,"money":80},
+{"id":13,"res":"Monster/Z5","animator":"Animator/Monster/Calm","atk":10,"moveSpeed":3,"roundSpeed":100,"hp":150,"atkOffst":1.4,"money":120},
+{"id":14,"res":"Monster/Z6","animator":"Animator/Monster/Calm","atk":10,"moveSpeed":3,"roundSpeed":100,"hp":200,"atkOffst":1.5,"money":150}
+]

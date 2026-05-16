@@ -1,0 +1,5 @@
+[
+{"id":1,"imgRes":"imgScene/GameScene1","name":"城中墓地","sceneName":"GameScene1","tips":"请守护城中墓地，不要让墓地里的尸体异变","towerHp":100,"money":200},
+{"id":2,"imgRes":"imgScene/GameScene2","name":"守护神剑","sceneName":"GameScene2","tips":"城外丧尸即将攻入城内，请借助守护神剑的力量，不要让丧尸攻入城内！","towerHp":100,"money":300},
+{"id":3,"imgRes":"imgScene/GameScene3","name":"最后领土","sceneName":"GameScene3","tips":"城内外已完全沦陷！这里是人类最后的圣地了！","towerHp":100,"money":400}
+]

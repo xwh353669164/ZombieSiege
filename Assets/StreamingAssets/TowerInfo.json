@@ -1,0 +1,11 @@
+[
+{"id":1,"name":"加农炮","money":200,"atk":50,"atkRange":4,"offsetTime":1.5,"roundSpeed":10,"next":2,"imgRes":"TowerImg/1_1","res":"Tower/1_1","type":1,"eff":"Eff/Fire1","sound":"Music/Tower1"},
+{"id":2,"name":"速击加农炮","money":300,"atk":50,"atkRange":4,"offsetTime":1,"roundSpeed":10,"next":3,"imgRes":"TowerImg/1_2","res":"Tower/1_2","type":1,"eff":"Eff/Fire1","sound":"Music/Tower1"},
+{"id":3,"name":"无限加农炮","money":500,"atk":50,"atkRange":4,"offsetTime":0.5,"roundSpeed":10,"next":0,"imgRes":"TowerImg/1_3","res":"Tower/1_3","type":1,"eff":"Eff/Fire1","sound":"Music/Tower1"},
+{"id":4,"name":"十字连弩","money":200,"atk":4,"atkRange":8,"offsetTime":0.2,"roundSpeed":20,"next":5,"imgRes":"TowerImg/2_1","res":"Tower/2_1","type":1,"eff":"Eff/Fire2","sound":"Music/Tower2"},
+{"id":5,"name":"重型弩","money":300,"atk":12,"atkRange":8,"offsetTime":0.2,"roundSpeed":20,"next":6,"imgRes":"TowerImg/2_2","res":"Tower/2_2","type":1,"eff":"Eff/Fire2","sound":"Music/Tower2"},
+{"id":6,"name":"攻城弩","money":500,"atk":20,"atkRange":8,"offsetTime":0.2,"roundSpeed":20,"next":0,"imgRes":"TowerImg/2_3","res":"Tower/2_3","type":1,"eff":"Eff/Fire2","sound":"Music/Tower2"},
+{"id":7,"name":"卫星塔","money":200,"atk":15,"atkRange":6,"offsetTime":0.5,"roundSpeed":0,"next":8,"imgRes":"TowerImg/3_1","res":"Tower/3_1","type":2,"eff":"Eff/Fire3","sound":"Music/Tower3"},
+{"id":8,"name":"闪电塔","money":300,"atk":25,"atkRange":6,"offsetTime":0.5,"roundSpeed":0,"next":9,"imgRes":"TowerImg/3_2","res":"Tower/3_2","type":2,"eff":"Eff/Fire3","sound":"Music/Tower3"},
+{"id":9,"name":"引雷塔","money":500,"atk":35,"atkRange":6,"offsetTime":0.5,"roundSpeed":0,"next":0,"imgRes":"TowerImg/3_3","res":"Tower/3_3","type":2,"eff":"Eff/Fire3","sound":"Music/Tower3"}
+]

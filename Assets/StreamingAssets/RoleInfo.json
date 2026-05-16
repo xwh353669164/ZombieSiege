@@ -1,0 +1,10 @@
+[
+{"id":1,"res":"Role/1engineer","atk":20,"type":1,"lockMoney":0,"tips":"工程师","hitEff":"Eff/1","profile":"由于是工程师，背包里只有扳手......"},
+{"id":2,"res":"Role/2scout","atk":40,"type":1,"lockMoney":50,"tips":"侦察兵","hitEff":"Eff/1","profile":"本还在执行任务，突然爆发丧尸，幸好身上还有小刀！"},
+{"id":3,"res":"Role/3gunner","atk":50,"type":2,"lockMoney":100,"tips":"士兵","hitEff":"Eff/Fire","profile":"接到指挥官指示，紧急拿着手枪来杀丧尸了......"},
+{"id":4,"res":"Role/4medic","atk":0,"type":1,"lockMoney":200,"tips":"医疗兵","hitEff":"Eff/Treat","profile":"虽然没有任何攻击力，但是研究出了治疗丧尸的疫苗！"},
+{"id":5,"res":"Role/5infantry","atk":30,"type":2,"lockMoney":300,"tips":"步兵","hitEff":"Eff/Fire","profile":"接到指挥官指示，必须杀死所有丧尸！"},
+{"id":6,"res":"Role/6sniper","atk":100,"type":2,"lockMoney":400,"tips":"狙击手","hitEff":"Eff/Fire","profile":"是部队里最厉害的狙击手，拥有熟练的狙击技术"},
+{"id":7,"res":"Role/7flammer","atk":15,"type":2,"lockMoney":500,"tips":"爆破匪徒","hitEff":"Eff/Fire","profile":"本来还是法外狂徒，但是丧尸来袭必须团结一致！"},
+{"id":8,"res":"Role/8officer","atk":200,"type":2,"lockMoney":600,"tips":"指挥官","hitEff":"Eff/Fire","profile":"部队最高职位！别看小身板，却有大力量！"}
+]
